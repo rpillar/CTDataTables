@@ -1,2 +1,1 @@
-SystemOrganization addCategory: #'CT-DataTables'!
-SystemOrganization addCategory: #'CT-DataTables-Manifest'!
+self packageOrganizer ensurePackage: #'CT-DataTables' withTags: #(#Manifest)!
